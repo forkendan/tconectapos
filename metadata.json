@@ -1,0 +1,8 @@
+{
+  "name": "Mi Tiendita — Administración y Punto de Venta",
+  "description": "Sistema mobile-first sencillo e intuitivo para administrar productos, inventario, punto de venta, fiados, proveedores y cálculos comerciales de una tienda de abarrotes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
