@@ -1,5 +1,5 @@
-import React, { useRef, useState } from 'react';
 import {
+  AlertTriangle,
   Calculator,
   ChevronRight,
   Database,
@@ -10,10 +10,10 @@ import {
   Truck,
   Upload,
   Users,
-  AlertTriangle,
 } from 'lucide-react';
-import { AppModule, StoreDatabase } from '../../types/store';
+import React, { useRef, useState } from 'react';
 import { DashboardSummary, storeService } from '../../services/storeService';
+import { AppModule, StoreDatabase } from '../../types/store';
 import { formatCurrency } from '../../utils/format';
 import { Modal } from '../common/Modal';
 
@@ -158,7 +158,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
           <div className="min-w-0">
             <h1 className="inline-flex items-center bg-[#051b7f] px-3.5 py-2 rounded-xl">
               <img
-                src="/assets/aistudio/logo_2bfc0e3a.png"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/logo_2bfc0e3a.png`}
                 alt="T-CONECTA"
                 className="h-5 sm:h-6 w-auto object-contain"
               />
